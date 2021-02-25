@@ -2,10 +2,10 @@ Páxina inicial do proxecto RankCity, diseñado e implementado polos membros do 
 
 ## Composición do grupo
 
-Adrián Xuíz García: CEO
-Lois Soto López: COO
-Javier Mejuto Vázquez: CTO
-Alejo Nahuel Cedeira Vidal: CDO e CXO
+- Adrián Xuíz García: CEO
+- Lois Soto López: COO
+- Javier Mejuto Vázquez: CTO
+- Alejo Nahuel Cedeira Vidal: CDO e CXO
 
 ## Funcionalidades básicas detectadas e asignadas
 
