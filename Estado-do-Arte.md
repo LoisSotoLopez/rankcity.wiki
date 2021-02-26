@@ -16,7 +16,7 @@ Funcionalidades:
 A maioría de aplicaciones deportivas están destinadas a que o usuario realice exercicio físico, xa sea caminando, correndo ou en bici. A principal ventaxa é que os usuarios en todo momento saben a distancia que están recorrendo e o tempo en relación á velocidade á que van. Ninguna destas ten a funcionalidade principal que queremos orientar nós: gamificar mediante un sistema de puntos as rúas que os usuarios visiten. 
 Outras funcionalidades destas apps é engadir o peso e estatura co fin de ter un control sobre as calorías que se queman a medida que se realiza o exercicio. Como son apps de adetramentos, ten sentido, pero nós non vamos a engadir ningún tipo de estudio a nivel físico sobre o usuario.
 Polo tanto, as apps máis importantes neste ámbito son:
- * Adidas Running: Aplicación de adidas destinada ao running.
- * Samsung Health: Aplicación preinstalada de Samsung que permite realizar diferentes exercicios físicos, incluíndo camiñar.
- * Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando.
- * Strava:  Aplicación móbil destinada estrictamente a corredores e ciclistas.
+     * Adidas Running: Aplicación de adidas destinada ao running.
+     * Samsung Health: Aplicación preinstalada de Samsung que permite realizar diferentes exercicios físicos, incluíndo camiñar.
+     * Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando.
+     * Strava:  Aplicación móbil destinada estrictamente a corredores e ciclistas.
