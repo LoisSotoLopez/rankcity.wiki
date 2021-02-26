@@ -17,7 +17,7 @@ Páxina inicial do proxecto RankCity, diseñado e implementado polos membros do 
 - Actualizacion do scoreboard dende servicios externos _(CDO)_
 
 A maiores, definíronse as seguintes funcionalidades extra:
-- Servicio de comprobación de highscore mediante realidade aumentada _(CTO)_
+- Comprobación polo usuario do highscore mediante unha interface de realidade aumentada _(CTO)_
 - Notificación de novo highscore mediante redes sociais (twitter, Instagram) _(CDO)_
 
 ## Target App
