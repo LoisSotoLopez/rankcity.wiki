@@ -23,6 +23,7 @@ Outras funcionalidades destas apps é engadir o peso e estatura co fin de ter un
 As apps máis famosas neste ámbito son:
 * Adidas Running: Aplicación de adidas destinada ao running.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg" width="300"></img>
+![Imagen de Adidas App](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg)
 * Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMenu.jpeg" width="300"></img>
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMapa.jpeg" width="300"></img>
