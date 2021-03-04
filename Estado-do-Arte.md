@@ -26,7 +26,7 @@ As funcionalidades desta app máis interesantes para o proxecto de Rankcity son:
 Posto que a temática de rutas xa está moi explotada por diversas apps, nós temos pensado un enfoque algo distinto, máis orientado á puntos estratéxicos ou rutas non percibidas polo usuario.
 
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/Wikiloc1.png" width="300">
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/Wikiloc2.jpeg" width="300">
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/Wikiloc2.jpg" width="300">
 
 ### Apps deportivas
 A maioría de aplicaciones deportivas están destinadas a que o usuario realice exercicio físico, xa sea caminando, correndo ou en bici. A principal ventaxa é que os usuarios en todo momento saben a distancia que están recorrendo e o tempo en relación á velocidade á que van. Ninguna destas ten a funcionalidade principal que queremos orientar nós: gamificar mediante un sistema de puntos as rúas que os usuarios visiten. 
