@@ -22,8 +22,7 @@ A maioría de aplicaciones deportivas están destinadas a que o usuario realice 
 Outras funcionalidades destas apps é engadir o peso e estatura co fin de ter un control sobre as calorías que se queman a medida que se realiza o exercicio. Como son apps de adetramentos, ten sentido, pero nós non vamos a engadir ningún tipo de estudio a nivel físico sobre o usuario.
 As apps máis famosas neste ámbito son:
 * Adidas Running: Aplicación de adidas destinada ao running.
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg" width="300"></img>
-![Imagen de Adidas App](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg)
+![Imagen de Adidas App](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg {width=40px height=400px})
 * Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMenu.jpeg" width="300"></img>
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMapa.jpeg" width="300"></img>
