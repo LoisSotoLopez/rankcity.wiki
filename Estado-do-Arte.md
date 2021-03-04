@@ -28,5 +28,5 @@ As apps máis importantes neste ámbito son:
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMenu.jpeg" width="300"></img>
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMapa.jpeg" width="300"></img>
 * Strava:  Aplicación móbil destinada estrictamente a corredores e ciclistas.
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/menustrava.jpeg" width="300"></img>
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/menuStrava.jpeg" width="300"></img>
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/mapa_strava.jpeg" width="300"></img>
