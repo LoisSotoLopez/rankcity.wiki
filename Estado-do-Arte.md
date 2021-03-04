@@ -14,11 +14,6 @@ Funcionalidades interesantes detectadas:
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootinfo.jpg" width="300"></img>
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootperfil.jpg" width="300"></img>
 
-![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootmapa.jpg)
-![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootruta.jpg)
-![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootinfo.jpg)
-![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootperfil.jpg)
-
 ### WikiLoc
 Falta por facer
 
