@@ -9,7 +9,7 @@ Funcionalidades interesantes detectadas:
  *   Grabar ruta realizada, crear “Lugares favoritos” de rutas realizadas. Información en tempo real da ruta que se está levando a cabo.
  *   Perfil de usuario. Rutas planificadas e completadas; lugares favoritos; coleccións (conxunto de rutas el lugares favoritos) que se poden compartir en redes sociais. 
 
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootmapa.jpg" width="48">
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootmapa.jpg" width="100"></img>
 ![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootmapa.jpg)
 ![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootruta.jpg)
 ![](https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/komootinfo.jpg)
