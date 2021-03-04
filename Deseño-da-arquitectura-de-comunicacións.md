@@ -6,4 +6,4 @@ Subsistemas detectados:
 - Base de datos non funcional
 
 Diagrama:
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/DiagramaComunicacions.png"></img>
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/DiagramaArquitecturaComunicacions.png"></img>
