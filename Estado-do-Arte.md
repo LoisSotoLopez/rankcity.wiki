@@ -6,12 +6,13 @@ App móbil centrada na realización de rutas de distinto tipo, dende senderismo 
 Funcionalidades interesantes detectadas: 
  *  Planificar rutas de interese introducindo ubicacións orixe e destino. Engade información de interese como tempo aproximado que levará, km percorridos, 
  dificultade, tipo de vías ou superficies, previsión meteorolóxica…
- *   Grabar ruta realizada, crear “Lugares favoritos” de rutas realizadas. Información en tempo real da ruta que se está levando a cabo.
- *   Perfil de usuario. Rutas planificadas e completadas; lugares favoritos; coleccións (conxunto de rutas el lugares favoritos) que se poden compartir en redes sociais. 
-
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/komootmapa.jpg" width="300"></img>
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/komootruta.jpg" width="300"></img>
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/komootinfo.jpg" width="300"></img>
+
+ *   Grabar ruta realizada, crear “Lugares favoritos” de rutas realizadas. Información en tempo real da ruta que se está levando a cabo.
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/komootruta.jpg" width="300"></img>
+
+ *   Perfil de usuario. Rutas planificadas e completadas; lugares favoritos; coleccións (conxunto de rutas el lugares favoritos) que se poden compartir en redes sociais. 
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/komootperfil.jpg" width="300"></img>
 
 ### WikiLoc
