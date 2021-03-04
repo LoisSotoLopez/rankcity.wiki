@@ -21,13 +21,13 @@ Falta por facer
 A maioría de aplicaciones deportivas están destinadas a que o usuario realice exercicio físico, xa sea caminando, correndo ou en bici. A principal ventaxa é que os usuarios en todo momento saben a distancia que están recorrendo e o tempo en relación á velocidade á que van. Ninguna destas ten a funcionalidade principal que queremos orientar nós: gamificar mediante un sistema de puntos as rúas que os usuarios visiten. 
 Outras funcionalidades destas apps é engadir o peso e estatura co fin de ter un control sobre as calorías que se queman a medida que se realiza o exercicio. Como son apps de adetramentos, ten sentido, pero nós non vamos a engadir ningún tipo de estudio a nivel físico sobre o usuario.
 As apps máis famosas neste ámbito son:
-* Adidas Running: Aplicación de adidas destinada ao running.
+* Adidas Running: Aplicación de adidas destinada ao running. Na captura pódese observar a distancia, o tempo e as calorías do adestramento e, na parte inferior, un menú co perfil do usuario, o progreso deste, a actividad actual y dos apartados de noticias e comunidad, no que ver retos e adestramentos de amigos.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg" width="300">
 
-* Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando.
+* Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando. Ten unha interfaz máis sinxela na que primeiro vemos un menú para elexir o adestramento a realizar e, na actividade actual, vemos o mapa da ruta e o tempo e ritmo que levamos.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMenu.jpeg" width="300">
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMapa.jpeg" width="300">
 
-* Strava:  Aplicación móbil destinada estrictamente a corredores e ciclistas.
+* Strava:  Aplicación móbil destinada estrictamente a corredores e ciclistas. Nesta app aparte de realizar un adestramento como nas demais, podemos engadir publicacións e fotos e así manter un contacto coa comunidade da aplicación.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/menuStrava.jpeg" width="300">
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/mapa_strava.jpeg" width="300">
