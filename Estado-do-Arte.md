@@ -25,8 +25,8 @@ As apps máis famosas neste ámbito son:
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/adidas.jpeg" width="300">
 
 * Mi Fit: Aplicación de Xiaomi que admite realizar adestramentos camiñando.
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMenu.jpeg" width="300"></img>
-<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMapa.jpeg" width="300"></img>
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMenu.jpeg" width="300">
+<img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/miFitMapa.jpeg" width="300">
 
 * Strava:  Aplicación móbil destinada estrictamente a corredores e ciclistas.
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/menuStrava.jpeg" width="300"></img>
