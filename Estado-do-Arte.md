@@ -8,7 +8,6 @@ Funcionalidades interesantes detectadas:
  dificultade, tipo de vías ou superficies, previsión meteorolóxica…
  *   Grabar ruta realizada, crear “Lugares favoritos” de rutas realizadas. Información en tempo real da ruta que se está levando a cabo.
  *   Perfil de usuario. Rutas planificadas e completadas; lugares favoritos; coleccións (conxunto de rutas el lugares favoritos) que se poden compartir en redes sociais. 
-![](https://drive.google.com/file/d/1tcH_8C4Tbiu2Dz4DEPQAudM3a5emUpUC/view?usp=sharing)
 
 ### WikiLoc
 Falta por facer
