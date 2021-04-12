@@ -16,7 +16,7 @@ Estado único, coa información mostrada, que varía dependendo do filtro selecc
 Está composto por un activity principal que controla o fragment de Google Maps asociado.
 
 ## Compoñente de Leaderboard
-Está composto por un fragment de Leaderboard. --descripcion-- O seu acceso controlase dende o "main". --posibles estados--
+Está composto por un fragment de Leaderboard. Pantalla na que o usuario tendrá acceso ao ranking global dos usuarios da aplicación, podendo filtrar por diferentes periodos de tempo. O seu acceso controlase dende o "main". Estado único, coa información mostrada, que varía dependendo do filtro seleccionado.
 
 
 _Nota: Tanto o fragment de Leaderboard, de Perfil e de Inicio están incluídos nun activity que é considerado o "main", e en todos aparece unha barra de navegación no borde inferior. Existe interconexión entre elas (dende unha calquera, pódese chegar ás demais)._
