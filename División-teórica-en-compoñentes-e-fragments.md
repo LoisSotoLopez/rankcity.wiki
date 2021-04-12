@@ -2,6 +2,8 @@
 ## Compoñente de Login
 Ten un activity de Login e un fragment de Logeado con Google. Conta cun formulario sinxelo de login e os botóns correspondentes a este login e máis ao acceso a un posible formulario de rexistro e máis ao login con autenticación de Google.
 
+Estado único, cos compoñentes de login.
+
 ## Compoñente de Interfaz de Inicio
 Está composto por un fragment de Inicio. Ista é a interfaz principal da nosa app, que contén unha mensaxe de benvida e a posibilidade de iniciar unha nova ruta. O seu acceso controlase dende o "main".
 
