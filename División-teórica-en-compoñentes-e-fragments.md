@@ -13,7 +13,7 @@ Está compostado por un fragment de Usuario. Dende esta pantalla poderase ver e 
 Estado único, coa información mostrada, que varía dependendo do filtro seleccionado.
 
 ## Compoñente de Realización de ruta
-Está composto por un activity principal que controla o fragment de Google Maps asociado. Nesta pantalla poderáse ver a ruta que está levando a cabo o usuario no mapa, ademais do tempo e da puntuación desta. Tamén, inclúe un botón de pausa para dar por rematada a ruta.
+Está composto por un activity principal que controla o fragment de Google Maps asociado. Nesta pantalla poderáse ver a ruta que está levando a cabo o usuario no mapa, ademais do tempo e da puntuación desta. Tamén, inclúe un botón de pausa para dar por rematada a ruta que inicia a actividade de Resumo de ruta.
 
 ## Compoñente de Resumo de ruta
 Está composto por un activity principal. Nesta pantalla vese a información de resumo da ruta levada a cabo, é dicir, o tempo que levou realizar a ruta e a puntuación acadada. Ademais, inclúe un botón para compartir a ruta realizada en redes sociais e outro botón para volver á pantalla de Inicio.
