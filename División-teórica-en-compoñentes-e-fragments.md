@@ -16,7 +16,7 @@ Estado único, coa información mostrada, que varía dependendo do filtro selecc
 Está composto por un activity principal que controla o fragment de Google Maps asociado. Nesta pantalla poderáse ver tanto o tempo como a puntuación en tempo real da ruta que está realizando o usuario. Ademais, inclúe un botón de pausa para dar por rematada a ruta.
 
 ## Compoñente de Resumo de ruta
-Está composto por un activity principal. Nesta pantalla vese a información de resumo da ruta levada a cabo, é dicir, o tempo que levou realizar a ruta e a puntuación acadada. Ademais, incluie un botón para compartir a ruta realizada e outro botón para volver á pantalla de Inicio.
+Está composto por un activity principal. Nesta pantalla vese a información de resumo da ruta levada a cabo, é dicir, o tempo que levou realizar a ruta e a puntuación acadada. Ademais, inclúe un botón para compartir a ruta realizada en redes sociais e outro botón para volver á pantalla de Inicio.
 
 ## Compoñente de Leaderboard
 Está composto por un fragment de Leaderboard. Pantalla na que o usuario tendrá acceso ao ranking global dos usuarios da aplicación, podendo filtrar por diferentes periodos de tempo. O seu acceso controlase dende o "main". Estado único, coa información mostrada, que varía dependendo do filtro seleccionado.
