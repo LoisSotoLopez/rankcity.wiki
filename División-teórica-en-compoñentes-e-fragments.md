@@ -1,6 +1,6 @@
 # División en compoñentes inicial
 ## Compoñente de Login
-Ten un activity de Login e un fragment de Logeado con Google. Conta cun formulario sinxelo de login e os botóns correspondentes a este login e máis ao acceso a un posible formulario de rexistro e máis ao login con autenticación de Google.
+Ten un activity de Login e un fragment de Logeado con Google. Conta cun formulario sinxelo de login e os botóns correspondentes. A maiores, conta cun acceso a un posible formulario de rexistro e unha pantalla axiliar de login con autenticación de Google.
 
 Estado único, cos compoñentes de login.
 
