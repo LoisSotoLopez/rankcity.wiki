@@ -2,7 +2,7 @@
 Temos definida unha paleta de colores iniciais:
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/paleta.jpg" width="100" height="100"></img>
 
-* Para o botón de inicio do recorrido, a idea é mostrar una animación aumentando o tamaño e mostrando un contraste co fondo principal.
+* Para o botón de inicio do recorrido, a idea é mostrar una animación aumentando o tamaño e mostrando un contraste co fondo principal. A maiores, mostrar unha conta atrás (por exemplo: 3, 2, 1) e aparecer no mapa co recorrido.
 * Animación para o leaderboard mostrando secuencialmente a lista de usuarios do ranking.
 
 ### Procesos pesados que aportan lag
@@ -11,5 +11,5 @@ Temos definida unha paleta de colores iniciais:
 
 
 ### Adaptación para o Target da app
-* Botón de "empezar" máis grande, centrado e con letra.
+* Botón de "empezar" máis grande, circular, centrado e con letra.
 * Botón de finalizar recorrido máis grande e con letra.
