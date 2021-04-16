@@ -2,7 +2,7 @@
 Temos definida unha paleta de colores iniciais:
 <img src="https://raw.githubusercontent.com/LoisSotoLopez/rankcity/main/FotosWiki/paleta.jpg" width="100" height="100"></img>
 
-* Para o botón de inicio do recorrido, a idea é mostrar una animación aumentando o tamaño e mostrando un contraste co fondo principal. A maiores, mostrar unha conta atrás (por exemplo: 3, 2, 1) e aparecer no mapa co recorrido.
+* Para o botón de inicio do recorrido, a idea é mostrar una animación aumentando o tamaño e mostrando un contraste co fondo principal. A maiores, mostrar unha conta atrás (por exemplo: 3, 2, 1) cargando o mapa en background.
 * Animación para o leaderboard mostrando secuencialmente a lista de usuarios do ranking.
 
 ### Procesos pesados que aportan lag
