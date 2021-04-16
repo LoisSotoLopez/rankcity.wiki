@@ -1,8 +1,5 @@
 ### Material Design
 Temos definida unha paleta de colores iniciais:
--
--
--
 
 ### Procesos pesados que aportan lag
 * Botón de parar o recorrido. Este botón é o encargado de lanzar a comunicación co Backend e enviar todos os datos do recorrido realizado. A información que se envía pode ser moi grande.
