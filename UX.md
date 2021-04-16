@@ -4,6 +4,7 @@ Temos definida unha paleta de colores iniciais:
 
 * Para o botón de inicio do recorrido, a idea é mostrar una animación aumentando o tamaño e mostrando un contraste co fondo principal. A maiores, mostrar unha conta atrás (por exemplo: 3, 2, 1) cargando o mapa en background.
 * Animación para o leaderboard mostrando secuencialmente a lista de usuarios do ranking.
+* Transición de espera á hora de finalizar o recorrido. ("Finalizando...")
 
 ### Procesos pesados que aportan lag
 * Botón de parar o recorrido. Este botón é o encargado de lanzar a comunicación co Backend e enviar todos os datos do recorrido realizado. A información que se envía pode ser moi grande.
