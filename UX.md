@@ -14,4 +14,4 @@ Temos definida unha paleta de colores iniciais:
 
 
 ### Adaptación para o Target da app
-
+A idea inicial é a de realizar un interfaz simple, atractiva e práctica xa que os usuarios necesitan realizar accións sobre a aplicación de manera rápida e intuitiva.
