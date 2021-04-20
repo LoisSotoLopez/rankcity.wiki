@@ -15,3 +15,6 @@ Temos definida unha paleta de colores iniciais:
 
 ### Adaptación para o Target da app
 A idea inicial é a de realizar un interfaz simple, atractiva e práctica xa que os usuarios necesitan realizar accións sobre a aplicación de manera rápida e intuitiva.
+
+Teremos coma base unha interfaz semellante á da app do Radar Covid do Goberno de España ([Radar Covid](https://play.google.com/store/apps/details?id=es.gob.radarcovid&hl=es&gl=US)), que ten un target semellante ao noso (moi amplio, polo que precisa dun manexo simple e sinxelo).
+Entre as características que teremos como base están a dos botóns contrastados e grandes, imaxes sinxelas de axuda ou decoración básica, texto grande e cunha fonte clara, menú inferior con iconas sinxelas e non demasiadas vías de conexión entre pantallas (máis aló das do propio menú integrado).
