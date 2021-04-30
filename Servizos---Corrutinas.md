@@ -1,10 +1,10 @@
 Na nosa aplicación temos definidas diferentes corrutinas que vamos a utilizar para facer chamadas á nosa API do Backend.
 
-* Obter datos do sobre o usuario
+* Obter datos sobre o perfil do usuario.
 
-* Ao iniciar recorrido, ir marcando e actualizando as rúas visitadas e a puntuación do usuario (futuro)
+* Ao iniciar o percorrido, ir marcando e actualizando as rúas visitadas e a puntuación do usuario (futuro).
 
-* Ao rematar o recorrido, almacenar o recorrido, as rúas e a puntuación final do usuario
+* Ao rematar o percorrido, almacenar o recorrido, as rúas e a puntuación final do usuario.
 
 * En principio, usaremos o leaderboard cunha API diferente á do noso backend, polo tanto teremos chamadas a esta API cando queramos mostrar o noso leaderboard.
 
