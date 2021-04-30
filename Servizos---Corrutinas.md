@@ -2,7 +2,7 @@ Na nosa aplicación temos definidas diferentes corrutinas que vamos a utilizar p
 
 * Obter datos do sobre o usuario
 
-* Ao iniciar recorrido, ir actualizando as rúas visitadas e a puntuación do usuario (futuro)
+* Ao iniciar recorrido, ir marcando e actualizando as rúas visitadas e a puntuación do usuario (futuro)
 
 * Ao rematar o recorrido, almacenar o recorrido, as rúas e a puntuación final do usuario
 
