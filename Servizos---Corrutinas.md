@@ -4,7 +4,7 @@ Na nosa aplicación temos definidas diferentes corrutinas que vamos a utilizar p
 
 * Ao iniciar o percorrido, ir marcando e actualizando as rúas visitadas e a puntuación do usuario (futuro).
 
-* Ao rematar o percorrido, almacenar o recorrido, as rúas e a puntuación final do usuario.
+* Ao rematar o percorrido, almacenar o recorrido, a data e a puntuación final do usuario. Polo tanto, ao pulsar no botón para dar por rematada a ruta, actuará a corrutina para facer una chamada a API e engadir os datos.
 
 * En principio, usaremos o leaderboard cunha API diferente á do noso backend, polo tanto teremos chamadas a esta API cando queramos mostrar o noso leaderboard.
 
