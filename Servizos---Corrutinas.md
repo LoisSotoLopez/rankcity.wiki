@@ -1,6 +1,6 @@
 Na nosa aplicación temos definidas diferentes corrutinas que vamos a utilizar para facer chamadas á nosa API do Backend.
 
-* Obter datos sobre o perfil do usuario.
+* Obter datos sobre o perfil do usuario: utilizáronse na _Activity_ de _login_, para executar as tarefas de comunicación co servizo de Autenticación e de Firebase de Google. Ademáis, as comunicacións pertinentes co noso backend tamén se inclúen no fluxo de execución das corrutinas, aínda que en primeira instancia non se faga unha comunición útil co noso servizo de almaceamento.
 
 * Ao iniciar o percorrido, ir marcando e actualizando as rúas visitadas e a puntuación do usuario (futuro).
 
