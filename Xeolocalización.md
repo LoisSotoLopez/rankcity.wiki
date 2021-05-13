@@ -6,7 +6,9 @@ Na nosa aplicación necesitamos pedir permisos de acceso á ubicación do dispos
 Actualmente obtemos a localización actual do usuario. Posteriormente, a idea é obter os diferentes sitios que o usuario vai visitando ata que pulse finalizar percorrido.
 
 ### Visualización dos mapas
-Amosaremos un mapa dinámico coa ubicación actual do usuario.
+Amosaremos un mapa dinámico coa ubicación actual do usuario. En futuras iteracións marcaremos tamén o recorrido do usuario polo mapa.
 
 Para facer todo isto, seguimos o seguinte proceso:
 * Sobrescribimos o método **onStart()** da nosa _MapsActivity_. Se temos permisos podemos chamar ao método **getLocation()** para obter a ubicación actual do usuario.
+* Collendo a lonxitude e a latitude podemos pasarlla ao mapa no método **getLocation()**. Tamén poñemos a _true_ a variable _isMyLocationEnabled_ para mostrar la ubicación actual.
+* No método onMapReady() tamén indicamos que mostre os botóns de zoom coa propiedade _uiSettings.isZoomControlsEnabled = true_
