@@ -11,4 +11,4 @@ Amosaremos un mapa dinámico coa ubicación actual do usuario. En futuras iterac
 Para facer todo isto, seguimos o seguinte proceso:
 * Sobrescribimos o método **onStart()** da nosa _MapsActivity_. Se temos permisos podemos chamar ao método **getLocation()** para obter a ubicación actual do usuario.
 * Collendo a lonxitude e a latitude podemos pasarlla ao mapa no método **getLocation()**. Tamén poñemos a _true_ a variable _isMyLocationEnabled_ para mostrar la ubicación actual.
-* No método onMapReady() tamén indicamos que mostre os botóns de zoom coa propiedade _uiSettings.isZoomControlsEnabled = true_
+* No método **onMapReady()** tamén indicamos que mostre os botóns de zoom coa propiedade _uiSettings.isZoomControlsEnabled = true_
