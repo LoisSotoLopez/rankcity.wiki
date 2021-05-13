@@ -3,7 +3,7 @@ Na nosa aplicación necesitamos pedir permisos de acceso á ubicación do dispos
 * No fragment _HomeFragment_, será onde implementemos a petición de permisos de ubicación. Para iso, no momento que se pulse o botón de inicio da ruta, chamarase á función **checkLocationPermission()** que comprobará se os permisos están aceptados para empezar a actividade do mapa. De non estar aceptados, chamarase a **requestLocationPermission()** que mostrará a notificación para que o usuario poida aceptar ou rexeitar os permisos de ubicación. Por último, sobreescribirase a función **onRequestPermissionResult()** para, en caso de aceptarse os permisos, iniciar a actividade do mapa, e, en caso de rexeitalos, mostrar un Toast como feedback de que foron rexeitados.
 
 ### Xeolocalización
-Necesitamos obter a localización actual do usuario.
+Actualmente obtemos a localización actual do usuario. Posteriormente, a idea é obter os diferentes sitios que o usuario vai visitando ata que pulse finalizar percorrido.
 
 ### Visualización dos mapas
 Amosaremos un mapa dinámico coa ubicación actual do usuario.
