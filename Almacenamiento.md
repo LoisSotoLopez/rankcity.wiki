@@ -5,3 +5,5 @@ Como almacenamiento principal da información da nosa aplicación temos unha bas
 
 # Almacenamiento auxiliar
 Como almacenamiento auxiliar pode ser una opción a utilización de _ROOM_ para ir almacenando a ubicación do usuario no momento no que está facendo o recorrido. O obxectivo de esto é ir gardándo a ubicación do usuario, polo tanto as rúas que visita, e ir sumando as puntuaciones obtidas por cada rúa. Con isto evitamos as chamadas continuas ao backend cada pouco tempo. Ao terminar o recorrido, obténse a puntuación total que é enviada ao backend. Tamén envíase a puntuación obtida por cada rúa, xa que depende das veces que foi visitada polo usuario.
+
+A maiores, nas SharedPreferences gárdase a información sobre se o user aceptou ou non o EULA que aparece ao comezo de todo. De ser posible, unha vez esté listo o Backend, trasladaremos esa confirmación á base de datos, por temas de comodidade e seguridade.
