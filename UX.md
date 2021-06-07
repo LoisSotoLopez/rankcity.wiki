@@ -6,7 +6,8 @@ Temos definida unha paleta de colores iniciais:
 * Animación para o leaderboard mostrando secuencialmente a lista de usuarios do ranking.
 * Transición de espera á hora de finalizar o recorrido. ("Finalizando...")
 * Botón de "empezar" máis grande, circular, centrado e con letra.
-* Botón de finalizar recorrido máis grande e con letra.
+* Botón de finalizar recorrido grande e con icono.
+* Botón para incluír foto de perfil con icono de cámara para que sea máis sinxelo de identificar.
 
 ### Procesos pesados que aportan lag
 * Botón de parar o recorrido. Este botón é o encargado de lanzar a comunicación co Backend e enviar todos os datos do recorrido realizado. A información que se envía pode ser moi grande.
