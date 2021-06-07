@@ -10,8 +10,8 @@ Páxina inicial do proxecto RankCity, diseñado e implementado polos membros do 
 ## Funcionalidades básicas detectadas e asignadas
 
 - Autentificación: Usuario rexistrado e invitado _(COO)_
-- Comezar rexistro de localizacións _(COO)_
-- Rematar rexistro e gardar informacion da ruta realizada _(CEO)_
+- Comezar rexistro de localizacións _(CTO)_
+- Rematar rexistro e gardar informacion da ruta realizada _(CTO)_
 - Mostrar información da ruta _(CEO)_
 - Axustes de usuario _(CTO)_
 - Actualizacion do scoreboard dende servicios externos _(CDO)_
