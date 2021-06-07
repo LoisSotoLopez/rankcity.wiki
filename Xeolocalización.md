@@ -9,6 +9,6 @@ Actualmente obtemos a localización actual do usuario. Posteriormente, a idea é
 Amosaremos un mapa dinámico coa ubicación actual do usuario. En futuras iteracións marcaremos tamén o recorrido do usuario polo mapa.
 
 Para facer todo isto, seguimos o seguinte proceso:
-* Sobrescribimos o método **onStart()** da nosa _MapsActivity_. Se temos permisos podemos chamar ao método **getLocation()** para obter a ubicación actual do usuario.
-* Collendo a lonxitude e a latitude podemos pasarlla ao mapa no método **getLocation()**. Tamén poñemos a _true_ a variable _isMyLocationEnabled_ para mostrar la ubicación actual.
+* Sobrescribimos o método **onStart()** da nosa _MapsActivity_ para chamar ao método **startLocationTracking**. Nesta función faráse uso de **LocationRequest** para establecer cada canto se actualizará a localización e a función **requestLocationUpdates** de **fusedLocationProviderClient** para inciar estas actualizacións periódicas da ubicación. Ademais, chamaráse á función **update()** que se explica a continuación.
+* Na función **update()**, tras cada actualización gardaráse a localización do usuario nunha lista que será pasada á función responsable do pintado da ruta no mapa. Ademais, haberá unha función que gardará o nome da rúa como un String, e outra función responsable de incrementar a puntuación en caso de que o usuario chegue a unha nova rúa non visitada anteriormente durante a ruta.
 * No método **onMapReady()** tamén indicamos que mostre os botóns de zoom coa propiedade _uiSettings.isZoomControlsEnabled = true_
