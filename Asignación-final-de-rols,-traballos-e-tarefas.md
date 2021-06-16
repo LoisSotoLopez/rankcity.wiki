@@ -8,28 +8,21 @@ _Para información máis detallada, revisar os commits de Git_
 
 ### Lois Soto López
 - Rol inicial: COO
-- Rol final:
-- Tarefas realizadas: -----------
-
-_Para información máis detallada, revisar os commits de Git_
-
-### Lois Soto López
-- Rol inicial: COO
-- Rol final:
+- Rol final: COO Login usuario
 - Tarefas realizadas: -----------
 
 _Para información máis detallada, revisar os commits de Git_
 
 ### Javier Mejuto Vázquez
 - Rol inicial: CTO
-- Rol final:
+- Rol final: CTO e CDO
 - Tarefas realizadas: -----------
 
 _Para información máis detallada, revisar os commits de Git_
 
 ### Alejo Nahuel Cedeira Vidal 
 - Rol inicial: CDO e CXO
-- Rol final:
+- Rol final: COO Backend de servizos
 - Tarefas realizadas: -----------
 
 _Para información máis detallada, revisar os commits de Git_
