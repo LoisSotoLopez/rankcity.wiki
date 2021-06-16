@@ -10,3 +10,4 @@ Consideramos importante mencionalos xa que non só son o producto dun proceso ex
 ## Lineas de traballo futuras
 * Engadir unha forma de organizar as rutas no Perfil e no Leaderboard mediante un filtro temporal
 * Gardar a foto do perfil do usuario no backend
+* Mostrar máis datos en detalle ao clickar nas tarxetas de Perfil ou Leaderboard (información coma usuario, tempo, cidade...)
