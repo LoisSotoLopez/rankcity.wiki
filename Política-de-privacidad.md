@@ -1,0 +1,1 @@
+No se hará un trato especial con los datos empleados en la aplicación. Las fotos generadas por la cámara no saldrán del propio móvil al estar guardadas en las SharedPreferences. La obtención de la localización en segundo plano se emplea unicamente para la creación de un score que en ningún caso permite conocer la ubicación exacta del usuario a otros usuarios o a nosotros mismos.
