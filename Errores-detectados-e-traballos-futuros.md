@@ -12,3 +12,4 @@ Consideramos importante este apartado xa que non só son o producto dun proceso 
 * Engadir unha forma de organizar as rutas no Perfil e no Leaderboard mediante un filtro temporal
 * Gardar a foto do perfil do usuario no backend
 * Mostrar máis datos en detalle ao clickar nas tarxetas de Perfil ou Leaderboard (información coma usuario, tempo, cidade...)
+* Diferentes sistemas de rankings (local, global, por país...)
