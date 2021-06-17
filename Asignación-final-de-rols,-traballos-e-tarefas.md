@@ -1,6 +1,6 @@
 ### Adrián Xuíz García
-- Rol inicial: CTO
-- Rol final: CTO e CXO
+- Rol inicial: CEO
+- Rol final: CEO e CXO
 - Tarefas realizadas:
 Diseño xeral de toda a app e revisión continua. Tarefas externas a Android Studio (creación do logo e diversos recursos gráficos, organización da wiki, xeración de versións do apk, control da Android Console, comunicacións cos profesores da materia...). Creación do boceto inicial da app e implementación da barra de navegación cos fragments. Revisión e correción de erros e bugs xerais ao longo de toda a app. 
 
