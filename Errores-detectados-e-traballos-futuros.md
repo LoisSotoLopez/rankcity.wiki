@@ -4,7 +4,8 @@ Consideramos importante este apartado xa que non só son o producto dun proceso 
 
 
 ## Errores importantes detectados
-* A implementación do log in coa conta de google é aínda un WIP, xa que falta o rexistro equivalente no noso back
+* A implementación do log in coa conta de google é aínda un WIP, xa que falta o rexistro equivalente no noso back.
+* Non se segue una arquitectura de programación consistente utilizando ViewModel e faise todo nunha clase, a extracción de datos da BD e o almacenamento. Sabemos que non é o mellor, pero quixemos facer as maiores funcionalidades posibles ata a data.
 
 
 ## Lineas de traballo futuras
