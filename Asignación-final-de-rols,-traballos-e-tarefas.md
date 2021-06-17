@@ -23,7 +23,7 @@ _Para información máis detallada, revisar os commits de Git_
 
 ### Alejo Nahuel Cedeira Vidal 
 - Rol inicial: CDO e CXO
-- Rol final: COO Backend de servizos
+- Rol final: CTO e CDO Backend de servizos
 - Tarefas realizadas: Implementación de todo o servidor do backend. Realización da API REST con Flask e conexión con base de datos Postgresql. Despligue deste en Heroku de maneira provisional. Exemplo de dockerización neste mesmo repositorio para probas locais. Integración completa do backend na aplicación, tanto as petición como aa disposición dos resultados nas activities e fragments correspondentes. Implementación do servicio en segundo plano para uso daa app sen necesidade de estar nela. Axuda inicial a Javier no referente aos maps e á ubicación e revisión continua do diseño e propuestas sobre este, engadindo detalles finais.
 
 _Para información máis detallada, revisar os commits de Git_
