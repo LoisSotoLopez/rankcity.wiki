@@ -5,6 +5,7 @@ Consideramos importante este apartado xa que non só son o producto dun proceso 
 
 ## Errores importantes detectados
 * Se clickeamos na notificación do servizo correndo en segundo plano, o proceso reiniciase en vez de recuperar o estado actual. Funciona correctamente se volvemos á app mediante o sistema de apps recentes
+* A implementación do log in coa conta de google é aínda un WIP, xa que falta o rexistro equivalente no noso back
 
 
 ## Lineas de traballo futuras
