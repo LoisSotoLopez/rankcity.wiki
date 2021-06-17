@@ -13,3 +13,6 @@ Consideramos importante este apartado xa que non só son o producto dun proceso 
 * Gardar a foto do perfil do usuario no backend
 * Mostrar máis datos en detalle ao clickar nas tarxetas de Perfil ou Leaderboard (información coma usuario, tempo, cidade...)
 * Diferentes sistemas de rankings (local, global, por país...)
+* Aumentar información provista ao usuario durante a ruta ou ao finalizala como km percorridos, velocidade media da ruta...
+* Mostrar na notificación do servizo a puntuación en tempo real da ruta
+
