@@ -17,7 +17,7 @@ _Para información máis detallada, revisar os commits de Git_
 ### Javier Mejuto Vázquez
 - Rol inicial: CTO
 - Rol final: CTO e CDO
-- Tarefas realizadas: implementación MapsActivity: actualizacións de ubicación do usuario, pintado da ruta realizada, calculo de puntuación e tempo, petición de permisos de xeolocalización (realizado en HomeFragment); implementación InfoActivity; implementación de screenshot de ruta e compartir en redes sociais; implementación multimedia: establecer foto de perfil a través da cámara ou galería de fotos e petición de permisos, xestión botón back para controlar fluxo de actividades.
+- Tarefas realizadas: implementación **MapsActivity**: actualizacións de ubicación do usuario, pintado da ruta realizada, calculo de puntuación e tempo, petición de permisos de xeolocalización (realizado en HomeFragment); implementación **InfoActivity**; implementación de screenshot de ruta e compartir en **redes sociais**; implementación **multimedia**: establecer foto de perfil a través da cámara ou galería de fotos e petición de permisos, xestión **botón back** para controlar fluxo de actividades.
 
 _Para información máis detallada, revisar os commits de Git_
 
