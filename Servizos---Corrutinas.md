@@ -14,4 +14,4 @@ Na nosa aplicación temos definidas diferentes corrutinas que vamos a utilizar p
 Polo tanto, para estos exemplos anteriores foi necesario a creación dun *Scope* para as corrutinas, para evitar a utilización do *GlobalScope*.
 
 # Servizos
-Na nosa app temos un servizo principal en segundo plano para que o recorrido que estea a facer o usuario non se perda cando se sae da app ou cando se bloquea o dispositivo. Para esto foi necesario crear unha clase **RouteService** partindo de Service e manexar aquí a creación dunha notificación meramente informativa(_notification_service_). Nesta notificación amosamos o tempo de recorrido que leva o usuario.
+Na nosa app temos un servizo principal en segundo plano para que o recorrido que estea a facer o usuario non se perda cando se sae da app ou cando se bloquea o dispositivo. Para esto foi necesario crear unha clase **RouteService** partindo de Service e manexar aquí a creación dunha notificación meramente informativa (_notification_service.yml_). Nesta notificación amosamos o tempo de recorrido que leva o usuario.
