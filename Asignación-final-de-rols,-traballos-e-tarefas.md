@@ -29,4 +29,4 @@ _Para información máis detallada, revisar os commits de Git_
 _Para información máis detallada, revisar os commits de Git_
 
 #### Polo xeral a realización das tarefas que vimos de enumerar foron realizadas integramente polas persoas ás que se asocian.  Non obstante, houbo unha comunicación constante entre os integrantes do grupo de cara á validación de requisitos.
-#### Do mesmo xeito, a idea proposta foi desenvolvida conceptualmente en igual medida polos integrantes do grupo. Destacamos tamén que a estimación en tempo e máis esforzo realizada ao comezo do proxecto foi adecuada ás condicións dos integrantes do grupo
+#### Do mesmo xeito, a idea proposta foi desenvolvida conceptualmente en igual medida polos integrantes do grupo. Destacamos tamén que se logrou unha acertada estimación en tempo e máis esforzo axustada ás condicións de dispoñibilidade dos integrantes do grupo.
